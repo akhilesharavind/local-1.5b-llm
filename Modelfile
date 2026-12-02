@@ -1,0 +1,10 @@
+FROM ./Qwen2.5-1.5B.Q4_K_M.gguf
+
+TEMPLATE """### User:
+{{ .Prompt }}
+
+### Assistant:
+"""
+
+PARAMETER stop "### User:"
+PARAMETER stop "<|endoftext|>"
